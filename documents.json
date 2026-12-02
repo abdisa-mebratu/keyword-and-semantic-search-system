@@ -1,0 +1,183 @@
+
+[
+  {
+    "id": "DOC-01",
+    "title": "Password Recovery",
+    "text": "Reset account passwords via the recovery page. A reset link is sent to your university email."
+  },
+  {
+    "id": "DOC-02",
+    "title": "Course Registration",
+    "text": "Register for courses in the student portal. Registration opens two weeks before each semester."
+  },
+  {
+    "id": "DOC-03",
+    "title": "Tuition Payment",
+    "text": "Pay tuition fees online or at bank branches. Keep the payment receipt as proof."
+  },
+  {
+    "id": "DOC-04",
+    "title": "Internet Connectivity",
+    "text": "Check Wi-Fi settings or contact IT support if the campus network is not working."
+  },
+  {
+    "id": "DOC-05",
+    "title": "Library Hours",
+    "text": "The library is open from 8 AM to 10 PM on weekdays and 9 AM to 5 PM on weekends."
+  },
+  {
+    "id": "DOC-06",
+    "title": "Exam Schedule",
+    "text": "Final exam dates and rooms are posted on the academic calendar two weeks before exams begin."
+  },
+  {
+    "id": "DOC-07",
+    "title": "Scholarship Application",
+    "text": "Apply for financial aid by submitting the scholarship form and proof of income before the deadline."
+  },
+  {
+    "id": "DOC-08",
+    "title": "Transcript Request",
+    "text": "Request an official transcript of your grades from the registrar office. Processing takes three days."
+  },
+  {
+    "id": "DOC-09",
+    "title": "Dormitory Housing",
+    "text": "Apply for campus housing through the housing office. Rooms are given first to new students."
+  },
+  {
+    "id": "DOC-10",
+    "title": "Student ID Card",
+    "text": "Collect your student ID card from the security office. Replacement of a lost card costs a small fee."
+  },
+  {
+    "id": "DOC-11",
+    "title": "Course Withdrawal",
+    "text": "Drop a course before the end of week four through the student portal to avoid a failing grade."
+  },
+  {
+    "id": "DOC-12",
+    "title": "Grade Appeal",
+    "text": "If you believe an exam mark is wrong, submit a written appeal to the department within ten days."
+  },
+  {
+    "id": "DOC-13",
+    "title": "Academic Calendar",
+    "text": "The academic calendar lists semester start dates, holidays, and the last day of classes."
+  },
+  {
+    "id": "DOC-14",
+    "title": "University Email",
+    "text": "Every student receives a university email address. Sign in with your student number to activate it."
+  },
+  {
+    "id": "DOC-15",
+    "title": "Two-Factor Authentication",
+    "text": "Turn on two-factor authentication to protect your account with a code sent to your phone."
+  },
+  {
+    "id": "DOC-16",
+    "title": "VPN Access",
+    "text": "Use the university VPN to reach library journals and internal systems from off campus."
+  },
+  {
+    "id": "DOC-17",
+    "title": "Printing Services",
+    "text": "Print and copy documents in the computer lab. Each student gets 100 free pages per semester."
+  },
+  {
+    "id": "DOC-18",
+    "title": "Campus Shuttle",
+    "text": "A free shuttle bus connects the main gate, the dormitories, and the city center every 20 minutes."
+  },
+  {
+    "id": "DOC-19",
+    "title": "Health Clinic",
+    "text": "The campus clinic offers free checkups and first aid. Bring your student ID card."
+  },
+  {
+    "id": "DOC-20",
+    "title": "Counseling Services",
+    "text": "Students feeling stressed or anxious can book a private session with a university counselor."
+  },
+  {
+    "id": "DOC-21",
+    "title": "Career Center",
+    "text": "The career center helps with CV writing, interview practice, and finding internships."
+  },
+  {
+    "id": "DOC-22",
+    "title": "Graduation Application",
+    "text": "Apply to graduate in your final semester. The registrar checks that all required credits are complete."
+  },
+  {
+    "id": "DOC-23",
+    "title": "Tuition Installments",
+    "text": "Fees can be paid in three installments if you submit a payment plan request before the semester starts."
+  },
+  {
+    "id": "DOC-24",
+    "title": "Lost and Found",
+    "text": "Items left on campus are kept at the security office for 30 days. Ask there for missing belongings."
+  },
+  {
+    "id": "DOC-25",
+    "title": "Borrowing Books",
+    "text": "Borrow up to five books for two weeks with your student ID. Renew them online to avoid fines."
+  },
+  {
+    "id": "DOC-26",
+    "title": "Study Room Booking",
+    "text": "Reserve a quiet group study room at the library desk or through the booking website."
+  },
+  {
+    "id": "DOC-27",
+    "title": "Free Software",
+    "text": "Students can download Microsoft Office and other licensed software for free using their university email."
+  },
+  {
+    "id": "DOC-28",
+    "title": "Student Clubs",
+    "text": "Join sports, music, and debate clubs. A list of clubs and meeting times is on the student affairs board."
+  },
+  {
+    "id": "DOC-29",
+    "title": "Computer Lab Access",
+    "text": "The computer lab is open during the day. Log in with your student account and respect the lab rules."
+  },
+  {
+    "id": "DOC-30",
+    "title": "Change of Major",
+    "text": "To switch your field of study, fill in the change-of-major form and get your advisor's signature."
+  },
+  {
+    "id": "DOC-31",
+    "title": "Study Abroad",
+    "text": "Exchange programs let you spend one semester at a partner university in another country."
+  },
+  {
+    "id": "DOC-32",
+    "title": "Cafeteria Meal Plans",
+    "text": "Buy a weekly meal plan at the cafeteria cashier. Vegetarian and halal meals are available."
+  },
+  {
+    "id": "DOC-33",
+    "title": "JWT Authentication",
+    "text": "The student portal API uses JWT tokens to verify login requests without storing sessions on the server."
+  },
+  {
+    "id": "DOC-34",
+    "title": "Single Sign-On",
+    "text": "Single sign-on lets you use one university login for the portal, email, and library systems."
+  },
+  {
+    "id": "DOC-35",
+    "title": "Course Waitlist",
+    "text": "If a course is full, join the waitlist. You are enrolled automatically when a seat opens."
+  },
+  {
+    "id": "DOC-36",
+    "title": "Disability Support",
+    "text": "Students with disabilities can request extra exam time and accessible materials from the support office."
+  }
+]

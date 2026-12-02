@@ -1,0 +1,16 @@
+[
+  {"id": "Q01", "type": "exact keyword", "query": "JWT authentication", "relevant": ["DOC-33"]},
+  {"id": "Q02", "type": "exact keyword", "query": "library hours", "relevant": ["DOC-05"]},
+  {"id": "Q03", "type": "exact keyword", "query": "VPN access", "relevant": ["DOC-16"]},
+  {"id": "Q04", "type": "exact keyword", "query": "tuition installments", "relevant": ["DOC-23"]},
+
+  {"id": "Q05", "type": "different wording", "query": "I forgot my password", "relevant": ["DOC-01"]},
+  {"id": "Q06", "type": "different wording", "query": "I need a place to sleep near the university", "relevant": ["DOC-09"]},
+  {"id": "Q07", "type": "different wording", "query": "I cannot afford my studies, is there free money?", "relevant": ["DOC-07"]},
+  {"id": "Q08", "type": "different wording", "query": "What day is my last test of the semester?", "relevant": ["DOC-06"]},
+
+  {"id": "Q09", "type": "technical or ambiguous", "query": "How do I log in?", "relevant": ["DOC-34", "DOC-01"]},
+  {"id": "Q10", "type": "technical or ambiguous", "query": "How do I register?", "relevant": ["DOC-02"]},
+  {"id": "Q11", "type": "technical or ambiguous", "query": "Read library journals from home", "relevant": ["DOC-16"]},
+  {"id": "Q12", "type": "technical or ambiguous", "query": "Secure login without storing sessions on the server", "relevant": ["DOC-33"]}
+]
