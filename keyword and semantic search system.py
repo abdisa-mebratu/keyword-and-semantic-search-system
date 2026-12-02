@@ -21,13 +21,12 @@ def search_keyword(query, k=3):
     query_vector = tfidf.transform([query])
     scores = cosine_similarity(query_vector, tfidf_doc_vectors)[0]
     best = scores.argsort()[::-1][:k]                   # positions of top-k scores
-    return [(doc_ids[i], doc_titles[i], round(float(scores[i]), 3))
-            for i in best if scores[i] > 0]             # skip docs sharing no words
+    return [(doc_ids[i], doc_titles[i], round(float(scores[i]), 3)) for i in best if scores[i] > 0]             # skip docs sharing no words
 
 
 # ---------- semantic search ----------
 model = SentenceTransformer("all-MiniLM-L6-v2")
-semantic_doc_vectors = model.encode(doc_texts, normalize_embeddings=True)  # once
+semantic_doc_vectors = model.encode(doc_texts, normalize_embeddings=True)  # done once
 
 def search_semantic(query, k=3):
     query_vector = model.encode([query], normalize_embeddings=True)        # same model
@@ -117,7 +116,9 @@ def search_hybrid(query, k=3, alpha=0.5):
     for i in range(len(documents)):
         a = keyword_scores.get(doc_ids[i], 0)            # 0 if no words matched
         b = semantic_scores.get(doc_ids[i], 0)
-        combined.append((doc_ids[i], doc_titles[i], alpha * a + (1 - alpha) * b))
+        score = alpha * a + (1 - alpha) * b
+        if score > 0:                                    # skip documents with no evidence at all
+            combined.append((doc_ids[i], doc_titles[i], score))
 
     combined.sort(key=lambda item: item[2], reverse=True)          # best first
     return [(d, t, round(s, 3)) for d, t, s in combined[:k]]
